@@ -67,6 +67,9 @@ export default defineConfig({
 		esbuildOptions: { target: 'es2022' }
 	},
 	server: {
+		watch: {
+			ignored: ['**/backend/**']
+		},
 		proxy: {
 			'/api': {
 				target: backendTarget,
